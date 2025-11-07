@@ -1,0 +1,5 @@
+﻿Core Libraries for Multi-Output MLP and Data Processing
+tensorflow
+numpy
+scikit-learn
+matplotlib
